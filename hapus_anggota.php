@@ -1,0 +1,19 @@
+<?php
+
+require_once "koneksi.php";
+
+$sql = "DELETE FROM anggota WHERE id=" . $_GET['id'];
+
+if (mysqli_query($conn, $sql)) {
+
+    header("refresh: 3;url=anggota.php");
+
+    echo "<p>Data berhasil dihapus.</p>";
+
+} else {
+
+    echo "<p>Ups, data gagal dihapus :(</p>";
+
+}
+
+?>
