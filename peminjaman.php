@@ -120,7 +120,7 @@
         <title> 4901 607062500011 Fahriza Ady Pradana </title> 
     </header>
 
-<h1>DATA BUKU</h1>
+<h1>DATA PEMINJAM</h1>
 <title> 4901 607062500011 Fahriza Ady Pradana </title> 
 
 <center> 
